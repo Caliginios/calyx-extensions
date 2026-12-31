@@ -1,10 +1,10 @@
 const mangayomiSources = [{
-  name: "MangaDex",
-  lang: "en",
-  baseUrl: "https://mangadex.org",
-  apiUrl: "https://api.mangadex.org",
-  itemType: 0,
-  isNsfw: false
+  "name": "MangaDex",
+  "lang": "en",
+  "baseUrl": "https://mangadex.org",
+  "apiUrl": "https://api.mangadex.org",
+  "itemType": 0,
+  "isNsfw": false
 }];
 
 class DefaultExtension extends MProvider {
@@ -138,7 +138,9 @@ class DefaultExtension extends MProvider {
       offset += batch.length;
     }
 
-    return { description, author: uniqueAuthors, genre, chapters };
+    const name = this._pickTitle(attr.title, attr.altTitles);
+    const imageUrl = this._buildCoverUrl(manga);
+    return { name, imageUrl, description, author: uniqueAuthors, genre, chapters };
   }
 
   async getPageList(chapterUrl) {
