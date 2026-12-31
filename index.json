@@ -1,0 +1,50 @@
+[
+  {
+    "name": "MangaDex",
+    "id": "mangadex-en",
+    "baseUrl": "https://mangadex.org",
+    "apiUrl": "https://api.mangadex.org",
+    "lang": "en",
+    "typeSource": "single",
+    "itemType": 0,
+    "isNsfw": false,
+    "version": "1.0.0",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/Caliginios/calyx-extensions/main/mangadex.js"
+  },
+  {
+    "name": "Weeb Central",
+    "id": "weebcentral-en",
+    "baseUrl": "https://weebcentral.com",
+    "apiUrl": "https://weebcentral.com",
+    "lang": "en",
+    "typeSource": "single",
+    "itemType": 0,
+    "isNsfw": false,
+    "version": "1.0.0",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/Caliginios/calyx-extensions/main/weebcentral.js"
+  },
+  {
+    "name": "Asura Scans",
+    "id": "asura-en",
+    "baseUrl": "https://asuracomic.net",
+    "apiUrl": "https://asuracomic.net",
+    "lang": "en",
+    "typeSource": "single",
+    "itemType": 0,
+    "isNsfw": false,
+    "version": "1.0.0",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/Caliginios/calyx-extensions/main/asura.js"
+  },
+  {
+    "name": "Comix",
+    "id": "comix-en",
+    "baseUrl": "https://comix.li",
+    "apiUrl": "http://127.0.0.1:8000",
+    "lang": "en",
+    "typeSource": "single",
+    "itemType": 0,
+    "isNsfw": false,
+    "version": "1.0.0",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/Caliginios/calyx-extensions/main/comix.js"
+  }
+]
