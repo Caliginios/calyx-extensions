@@ -33,7 +33,7 @@ class DefaultExtension extends MProvider {
     const res = await this.client.get(url, this.getHeaders(url));
     const doc = new Document(res.body);
 
-    const articles = doc.select("article.bg-base-100, article");
+    const articles = doc.select("article.bg-base-300, article.bg-base-100, article");
     const list = [];
 
     for (const el of articles) {

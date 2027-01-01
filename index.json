@@ -9,6 +9,7 @@
     "itemType": 0,
     "isNsfw": false,
     "version": "1.0.0",
+    "hasCloudflare": false,
     "sourceCodeUrl": "https://raw.githubusercontent.com/Caliginios/calyx-extensions/main/mangadex.js"
   },
   {
@@ -21,18 +22,20 @@
     "itemType": 0,
     "isNsfw": false,
     "version": "1.0.0",
+    "hasCloudflare": true,
     "sourceCodeUrl": "https://raw.githubusercontent.com/Caliginios/calyx-extensions/main/weebcentral.js"
   },
   {
     "name": "Asura Scans",
     "id": "asura-en",
-    "baseUrl": "https://asuracomic.net",
-    "apiUrl": "https://asuracomic.net",
+    "baseUrl": "https://asurascans.com",
+    "apiUrl": "https://api.asurascans.com",
     "lang": "en",
     "typeSource": "single",
     "itemType": 0,
     "isNsfw": false,
     "version": "1.0.0",
+    "hasCloudflare": true,
     "sourceCodeUrl": "https://raw.githubusercontent.com/Caliginios/calyx-extensions/main/asura.js"
   },
   {
@@ -45,6 +48,7 @@
     "itemType": 0,
     "isNsfw": false,
     "version": "1.0.0",
+    "hasCloudflare": true,
     "sourceCodeUrl": "https://raw.githubusercontent.com/Caliginios/calyx-extensions/main/comix.js"
   }
 ]
